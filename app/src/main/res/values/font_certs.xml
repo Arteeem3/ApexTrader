@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYD
+            VQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4g
+            VmsZXcxEDAOBgNVBAoTB0FuZHJvaWQxEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNV
+            BAMTB0FuZHJvaWQxIjAgBgkqhkiG9w0BCQEWE2FuZHJvaWRAYW5kcm9pZC5jb20w
+            HhcNMDgwNDI1MjIxMjUxWhcNMzUwOTEwMjIxMjUxWjCBlDELMAkGA1UEBhMCVVMx
+            EzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxEDAO
+            BgNVBAoTB0FuZHJvaWQxEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJv
+            aWQxIjAgBgkqhkiG9w0BCQEWE2FuZHJvaWRAYW5kcm9pZC5jb20wggEiMA0GCSqG
+            SIb3DQEBAQUAA4IBDwAwggEKAoIBAQCnSMFGSLni2MbGPLgDy3c1y10a00kBK/Co
+            prgVjvnRLjPBhWqSwsN1fgGQ1Xbj9VJHcm/FHfHGoJU6z5bIjVH6g6RJpXJiHBF
+            R6HQcKJA+WMYX/YDTlC2g2d5P7bk+lb8Ccg0VXeEPNJcVPv3n26E5N00S4f3JFHG
+            nY1vTSN+LJ/lNkj3GKSfK6v7G/LCXA13aKTcKMgJKCC5mWMZ0gQiQb8Y2vEGr8j
+            J4BZYF5/IwPqZGJCKIiEZ+gDZH3FRv1V/a4J7gNkOF9vJoH2EcKPam5ghUiW2OH
+            OM7DNXV3U0KBD/Fvro7gf2hDcaL7oaW5I1cIpEuPWxb4UrPaVcTAgMBAAGjgfww
+            gfkwHQYDVR0OBBYEFIdA2jS8gEB6sa3FaE8Ynz4gZkL1MIHJBgNVHSMEgcEwgb6A
+            FIdA2jS8gEB6sa3FaE8Ynz4gZkL1oYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEG
+            A1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UE
+            ChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEi
+            MCAGCSqGSIb3DQEJARYTZW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwG
+            A1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnp4N1JI3jHL8s7EwMnzxLP
+            RBd0zBAGpzWYMjQmDrLG9p4kOPC7m2a+LYK/ieI8gY1E1HYR3vMByT/1MNbHjpao
+            JrQU3MUsPE0GNk2nv10A/BHIMz0BySVum3z//LvEa+E6jHBdFW5HRXz1FNx3gGwG
+            P95EqMPS2muM/qp4hnW9Hcl4QOKnKJdHAHBxfGM0MMKZ67jwdvMOKrDR8j5VB6G
+            DGJHX2oaQb9PoVJr2QiC2NyLCXsg/l2UqXjn3gxXJxvF0UA/wgfO0gVqnXUBJWev
+            WGmqGTg/de4aXNkL7pO3XqPz+XNpRI6hyVnGm7uFOrHF3IhxSB5E5LuVoVkx0j0=
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNV
+            BAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBW
+            aWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4G
+            A1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQx
+            CzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3Vu
+            dGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9p
+            ZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgC
+            ggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2Ju
+            GACR1JI4ZFLQIK/L8YumTODNk8QIMHlCUZEJMFwGvIqaVIGa2cMjW9mWMIpwNRV
+            FQBEBG04dNQWPt2dqMFXELg8emRg3fTkYDLrjAKB+EMBb9TIzLtYSgCHE8i3N4xM
+            +GI4p/sPnTN0Zt0mYBcuEowNf3IszVxOxTSBJ4ST0MSY5TQSKX03iqzCGG0JGLHG
+            qjqQbL5kg1UvheDGWNm7JIsMsXr7Hz0dW0ssfwTHBO4YXbqEz4BFnQQMNG60JmGb
+            Rw3IhNEP/yenGcekrEb1E3kCAwEAAaOB7jCB6zAdBgNVHQ4EFgQUhLL0BIFxeMuy
+            6VlC+jW1ECCHGqkwgbsGA1UdIwSBszCBsIAUhLL0BIFxeMuy6VlC+jW1ECCHGqmh
+            eKR2MHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQH
+            Ew1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMH
+            QW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZIIJAMLgh0ZkSjCNMAwGA1UdEwQFMAMB
+            Af8wDQYJKoZIhvcNAQEEBQADggEBADmBCrG1ov0uS2a0I4IepiGvUKgDz5Qfaoan
+            rsgqEH1cQKXE6H2GBFy0dHaHN7wecCcNRKFSy+6f0IG7YyH2Q8apMkB3F2LDBX/N
+            8c73QWC7e8Z7dDjEcaH+Nj4eUPVbKPb4u6V9mZOMsEKmrDHnQKb/s3pB6qAVFby
+            X8DP3a7kBKlyGlhdOEaj74rP3VNS0yXbfRGT/e4E7hT0ASfb8hmMIio3MN7aCT37
+            Lp3MueeyWJfae4T43X9s7s3jbAPn9cDFALzz/gkHmNb2KYsD0/WL8R0JRx/k8Ut0
+            lMj1qTyiMFUm/ZoDQ/AxORbfMEJ1SGWP0gKhxNqRCHlYIRE0u1A=
+        </item>
+    </string-array>
+</resources>
